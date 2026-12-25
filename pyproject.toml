@@ -1,0 +1,17 @@
+[project]
+name = "diy-command-line-tool"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Brandon Rohrer", email = "brohrer@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+boop = "diy_command_line_tool.cli:boop"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
