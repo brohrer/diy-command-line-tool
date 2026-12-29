@@ -18,7 +18,12 @@ def grep_py_files():
         for file in files:
             if file[-3:] == ".py":
                 pathname = os.path.join(root, file)
-                with open(pathname, "rt") as f:
+                with open(
+                    pathname,
+                    mode="rt",
+                    encoding='utf-8',
+                    errors='ignore',
+                ) as f:
                     lines = f.readlines()
                     for i_line, line in enumerate(lines):
                         if line.find(searchterm) >= 0:
