@@ -1,7 +1,7 @@
 [project]
 name = "diy-command-line-tool"
-version = "0.1.0"
-description = "Add your description here"
+version = "0.2.0"
+description = "Examples of command line tools"
 readme = "README.md"
 authors = [
     { name = "Brandon Rohrer", email = "brohrer@gmail.com" }
@@ -11,6 +11,7 @@ dependencies = []
 
 [project.scripts]
 boop = "diy_command_line_tool.cli:boop"
+greppy = "diy_command_line_tool.cli:grep_py_files"
 
 [build-system]
 requires = ["hatchling"]
